@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tillgänglighet</title>
+
+    <!-- css -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- google font: young serif & karla -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300&family=Karla:ital,wght@0,200..800;1,200..800&family=Young+Serif&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- skip to main content -->
+    <a href="#skipToMain" id="skipLink">Hoppa till huvudinnehåll</a>
+
+    <!-- navbar med logo and links -->
+    <nav>
+        <div id="logo">
+            <!-- logo made with canva -->
+            <img src="../img/webbverket-logo.png" alt="logo">
+            <h1>WEBBVERKET</h1>
+        </div>
+        <div>
+            <!-- hamburger menu -->
+            <input type="checkbox" id="toggleMenu" style="display: none;">
+            <label for="toggleMenu" id="hamburgerMenu">&#8801;</label>
+
+            <!-- navigation links -->
+            <ul id="navLinks">
+                <li><a class="links" href="../index.html">Start</a></li>
+                <li><a class="links" href="./projects.html">Projekt</a></li>
+                <li><a class="links" href="./tillganglighet.html">Tillgänglighet</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- main content -->
+    <main id="skipToMain">
+
+        <!-- tillgänglighetsredogörelse from digg.se -->
+        <article id="accessibilityInfo">
+            <h1>Tillgänglighet för webbverket.se</h1>
+            <p>Redogörelsen avser webbverket.se version 1.0, offentliggjord den 23 mars 2025.</p>
+
+            <p>WEBBVERKET står bakom den här webbplatsen. Vi vill att så många som möjligt ska kunna använda den. Det
+                här dokumentet beskriver hur webbverket.se uppfyller lagen om tillgänglighet till digital offentlig
+                service, eventuella kända tillgänglighetsproblem och hur du kan rapportera brister till oss så att vi
+                kan åtgärda dem. </p>
+
+            <h2>Hur tillgänglig är webbplatsen?</h2>
+            <p>Vi har inga kända brister i tillgängligheten för den här webbplatsen.</p>
+
+            <h2>Vad kan du göra om du inte kan använda delar av webbplatsen?</h2>
+            <p>Om du behöver innehåll från webbplatsen som inte är tillgängligt för dig, men som är undantaget från
+                lagens tillämpningsområde enligt beskrivning nedan, kan du meddela oss. </p>
+
+            <ul>
+                <li>Svarstiden är normalt 1-2 dagar.</li>
+                <li>Du kan kontakta oss på följande sätt: </li>
+                <li>Skicka e-post till webb@verket.se </li>
+                <li>Ring 010-xxxxxxx</li>
+            </ul>
+
+            <h2>Rapportera brister i webbplatsens tillgänglighet</h2>
+            <p>Vi strävar hela tiden efter att förbättra den mobila applikationens tillgänglighet. Om du upptäcker
+                problem som inte är beskrivna på den här sidan, eller om du anser att vi inte uppfyller lagens krav,
+                meddela oss så att vi får veta att problemet finns. </p>
+
+            <h2>Tillsyn</h2>
+            <p>Myndigheten för digital förvaltning, Digg, har ansvaret för tillsyn över lagen om tillgänglighet till
+                digital offentlig service. Du kan <a href="https://www.digg.se/tdosanmalan">anmäla till Digg</a> om du
+                tycker att vår digitala service har brister i
+                tillgänglighet.
+                Du kan också <a href="https://www.digg.se/tdosanmalan">anmäla till Digg</a> om du tycker att vår
+                bedömning av vad som är oskäligt betungande ska
+                granskas, om du tycker att vår tillgänglighetsredogörelse har brister eller om du tycker att vi inte har
+                hanterat din begäran om tillgängliggörande korrekt. </p>
+
+            <h2>Teknisk information om webbplatsens tillgänglighet</h2>
+            <p>Den här webbplatsen är delvis förenlig med lagen om tillgänglighet till digital offentlig
+                service, på grund av de aspekter som behöver överskådas manuellt som beskrivs nedan.</p>
+
+            <h2>Innehåll som behöver överskådas manuellt</h2>
+
+            <ul id="adjustmentsInfo">
+                <li>Kontrollera om länkarna för att hoppa över upprepade innehållsblock är placerade korrekt och
+                    fungerar som avsett. (WCAG 2.1 - Riktlinje 2.4.1)</li>
+                <li>Kontrollera att sidan har en korrekt rubrikhierarki (minst en nivå 1-rubrik). (WCAG 2.1 - Riktlinje
+                    1.3.1 och 2.4.10)</li>
+                <li>Kontrollera att kontrastförhållandet mellan text och bakgrund uppfyller minst 4.5:1 för större text
+                    och 7:1 för normal textstorlek. (WCAG 2.1 - Riktlinje 1.4.6)</li>
+                <li>Kontrollera att länkar är tydligt beskrivna så att användare kan förstå länkarnas syfte och mål utan
+                    att behöva undersöka sammanhanget. (WCAG 2.1 - Riktlinje 2.4.9)</li>
+            </ul>
+
+
+            <h2>Hur vi har testat webbplatsen</h2>
+            <p>Vi har gjort en självskattning av webbplatsen med hjälp av <a
+                    href="https://accessmonitor.acessibilidade.gov.pt/">accessMonitor 2.1</a>. Senaste bedömningen
+                gjordes den 23 mars 2025.</p>
+
+        </article>
+    </main>
+
+    <!-- footer -->
+    <footer>
+        <ul>
+            <li>webb@verket.se</li>
+            <li>010-xxxxxxx</li>
+            <li>Sveavägen 123</li>
+            <li>113 34 Stockholm</li>
+            <li>Sverige</li>
+        </ul>
+    </footer>
+
+</body>
+
+</html>

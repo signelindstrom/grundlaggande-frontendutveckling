@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Start</title>
+
+    <!-- css -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- google font: young serif & karla -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300&family=Karla:ital,wght@0,200..800;1,200..800&family=Young+Serif&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- skip to main content -->
+    <a href="#skipToMain" id="skipLink">Hoppa till huvudinnehåll</a>
+
+
+    <!-- navbar with logo and links -->
+    <nav>
+        <div id="logo">
+            <!-- logo made with canva -->
+            <img src="/img/webbverket-logo.png" alt="logo">
+            <h1>WEBBVERKET</h1>
+        </div>
+        <div>
+            <!-- hamburger menu -->
+            <input type="checkbox" id="toggleMenu" style="display: none;">
+            <label for="toggleMenu" id="hamburgerMenu">&#8801;</label>
+
+            <!-- navigation links -->
+            <ul id="navLinks">
+                <li><a class="links" href="index.html">Start</a></li>
+                <li><a class="links" href="links/projects.html">Projekt</a></li>
+                <li><a class="links" href="links/tillganglighet.html">Tillgänglighet</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- header -->
+    <header>
+        <section id="headerTitle">
+            <h1>Hitta rätt lösning för dig!</h1>
+        </section>
+        <div id="headerText">
+            <p>Vi på WEBBVERKET jobbar dagligen för att skapa webbaserade lösningar för våra kunder. Med ett team av
+                programmerare, designers och kommunikatörer säkerställer vi att allt blir precis som du vill ha det till
+                ditt ändamål. Med många fina och välproducerade projekt i baggaget, är vi säkra på att vi har det som
+                krävs för att hitta rätt lösning för just dig!</p>
+        </div>
+    </header>
+
+    <!-- main content -->
+    <main id="skipToMain">
+        <section id="mainContent">
+            <!-- information -->
+            <h1>Hör av dig, så hjälper vi!</h1>
+            <p>Hos WEBBVERKET är inga idéer för små eller förstora. Och vet du inte vad det är du vill ha? Då finns vi
+                här att bolla idéer och tankar med. Fyll i formuläret nedan för att ta första steget till en webblösning
+                där bara du sätter gränserna. Skriv lite om dina planer och visioner så hör vi av oss så fort som
+                möjligt med offert och en första mötestid för att göra alla dina drömmar till verklighet. Det går även
+                bra att höra av dig till oss om frågor eller funderingar du har. </p>
+        </section>
+
+        <!-- contact form -->
+        <form id="contactForm">
+            <h2>Kontakta oss</h2>
+
+            <!-- input message -->
+            <label for="message">Skriv ditt meddelande här</label>
+            <textarea id="message" required></textarea>
+
+            <!-- input name -->
+            <label for="name">Namn</label>
+            <input type="text" id="name" required>
+
+            <!-- input email -->
+            <label for="email">E-post</label>
+            <input type="email" id="email" required>
+
+            <!-- select subject -->
+            <label for="select">Ämne</label>
+            <select id="select">
+                <option value="">Offert</option>
+                <option value="">Frågor</option>
+                <option value="">Tillgänglighet</option>
+                <option value="">Annat</option>
+            </select>
+
+            <!-- submit button -->
+            <button type="submit" id="formButton">Skicka</button>
+        </form>
+    </main>
+
+    <!-- footer -->
+    <footer>
+        <ul>
+            <li>webb@verket.se</li>
+            <li>010-xxxxxxx</li>
+            <li>Sveavägen 123</li>
+            <li>113 34 Stockholm</li>
+            <li>Sverige</li>
+        </ul>
+    </footer>
+
+</body>
+
+</html>

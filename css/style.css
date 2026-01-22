@@ -1,0 +1,457 @@
+/* universal */
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    outline: 0;
+}
+
+body {
+    max-width: 100vw;
+    font-family: 'Karla';
+}
+
+/* navbar */
+nav {
+    display: flex;
+    padding: 10px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #54755A;
+    font-family: 'Young Serif';
+    color: #ffffff;
+    height: 6em;
+}
+
+/* logo with text and img */
+#logo {
+    display: flex;
+    align-items: center;
+}
+
+#logo>img {
+    height: 70px;
+}
+
+/* navigation links */
+#navLinks {
+    list-style-type: none;
+    display: flex;
+}
+
+.links {
+    text-decoration: none;
+    color: #ffffff;
+    padding-right: 20px;
+    padding-left: 20px;
+    text-align: center;
+    border-radius: 25px;
+}
+
+.links:hover {
+    color: #212529;
+    background-color: #ffffff;
+    border-radius: 25px;
+}
+
+/* hamburger menu for smaller screen */
+#hamburgerMenu {
+    font-size: 35px;
+    cursor: pointer;
+    display: none;
+}
+
+/* skip link to main content */
+#skipLink {
+    background-color: #54755A;
+    color: #ffffff;
+    position: absolute;
+    top: 6em;
+}
+
+#skipLink:hover {
+    background-color: #ffffff;
+    color: #1D4736;
+}
+
+/* footer */
+footer {
+    color: #ffffff;
+    position: relative;
+    bottom: 0;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    background-color: #54755A;
+    line-height: 1.5;
+}
+
+footer>ul {
+    list-style-type: none;
+}
+
+
+
+/* index.html */
+
+/* header with h1 and text */
+header {
+    height: 40em;
+    display: flex;
+    flex-flow: column;
+    justify-content: space-evenly;
+}
+
+#headerTitle {
+    font-family: 'Young Serif';
+    font-size: x-large;
+    background: linear-gradient(90deg, #1D4736 0%, #54755A 100%);
+    color: #ffffff;
+    height: 200px;
+    align-content: center;
+    line-height: 1.8;
+    padding-left: 5%;
+}
+
+#headerText {
+    background: linear-gradient(90deg, #54755A 0%, #1D4736 100%);
+    color: #ffffff;
+    height: 200px;
+    align-content: center;
+    text-align: right;
+    font-size: 1em;
+    line-height: 1.8;
+    padding-left: 40%;
+    padding-right: 5%;
+}
+
+/*  main content: information and contact form */
+#mainContent {
+    background-color: #1D4736;
+    color: #ffffff;
+    height: 250px;
+    line-height: 1.8;
+    text-align: center;
+    display: flex;
+    flex-flow: column;
+    justify-content: space-evenly;
+    align-items: center;
+    height: fit-content;
+}
+
+#mainContent>p {
+    width: 50%;
+}
+
+#mainContent>button>a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Young Serif';
+}
+
+#mainContent>button>a:hover {
+    color: #212529;
+}
+
+#contactForm {
+    display: flex;
+    flex-flow: column;
+    justify-content: space-evenly;
+    align-items: center;
+    font-family: 'Young Serif';
+    background-color: #1D4736;
+    color: #ffffff;
+    padding: 30px;
+    margin-bottom: 10em;
+}
+
+#contactForm>h2 {
+    letter-spacing: 1px;
+}
+
+/* contact form: name, email */
+#contactForm>input {
+    width: 50%;
+    height: 40px;
+    font-size: large;
+    padding: 15px;
+    border-radius: 25px;
+    color: #212529;
+    font-family: 'Karla';
+    margin: 10px;
+}
+
+/* contact form: message */
+#contactForm>textarea {
+    resize: none;
+    width: 50%;
+    height: 200px;
+    border-radius: 25px;
+    padding: 15px;
+    font-family: 'Karla';
+    font-size: large;
+    color: #212529;
+    margin: 10px;
+}
+
+/* contact form: subject select */
+#contactForm>select {
+    width: 50%;
+    height: 40px;
+    font-size: large;
+    padding-left: 15px;
+    border-radius: 25px;
+    color: #212529;
+    font-family: 'Karla';
+    margin: 10px;
+    cursor: pointer;
+}
+
+/* submit button */
+#formButton {
+    margin-top: 20px;
+    background-color: #54755A;
+    border-radius: 25px;
+    width: 150px;
+    height: 50px;
+    border: none;
+    color: #ffffff;
+    font-family: 'Young Serif';
+    cursor: pointer;
+}
+
+
+
+/* tillganglighet.html */
+
+#accessibilityInfo {
+    margin-top: 5em;
+    margin-bottom: 5em;
+    background-color: #1D4736;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    display: flex;
+    flex-flow: column;
+    justify-content: space-evenly;
+    align-items: center;
+    line-height: 1.8;
+}
+
+#accessibilityInfo>h1 {
+    font-family: 'Young Serif';
+    letter-spacing: 1px;
+    padding-top: 40px;
+}
+
+#accessibilityInfo>p {
+    width: 40%;
+    padding-bottom: 40px;
+}
+
+#accessibilityInfo>ul {
+    list-style-type: none;
+    padding-bottom: 40px;
+    text-align: center;
+    width: 40%;
+}
+
+#adjustmentsInfo>li {
+    list-style-type: disc;
+    padding: 10px;
+}
+
+#accessibilityInfo>p>a {
+    color: #ffffff;
+}
+
+#accessibilityInfo>p>a:visited {
+    color: #ffffff;
+}
+
+#accessibilityInfo>p>a:hover {
+    background-color: #ffffff;
+    color: #1D4736;
+}
+
+
+
+/* projects.html */
+
+/* cards with previous projects  */
+#projectPreview>h1 {
+    text-align: center;
+    color: #212529;
+    font-family: 'Young Serif';
+    padding-top: 30px;
+}
+
+#projectCards {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 60px;
+    flex-flow: row wrap;
+}
+
+#projectCards>article {
+    width: 450px;
+    background-color: #54755A;
+    color: #ffffff;
+    border-radius: 25px;
+    text-align: center;
+    padding-top: 20px;
+    margin: 20px;
+    font-family: 'Young Serif';
+}
+
+.imgCredit {
+    font-family: 'Karla';
+}
+
+.imgCredit>a {
+    text-decoration: none;
+}
+
+.projectImg {
+    padding: 20px;
+    width: 100%;
+    height: auto;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+
+
+/* media queries */
+
+
+@media screen and (max-width: 1200px) {
+
+    /* index.html */
+    /* makes form inputs take up more space */
+    #contactForm>input {
+        width: 70%;
+    }
+
+    #contactForm>select {
+        width: 70%;
+    }
+
+    #contactForm>textarea {
+        width: 70%;
+    }
+
+
+    /* tillganglighet.html */
+    /* make text take upp more space on screen */
+    #accessibilityInfo>p {
+        width: 60%;
+    }
+}
+
+
+@media screen and (max-width: 1000px) {
+
+    /* index.html */
+    /* makes font-size smaller */
+    #headerText>p {
+        font-size: 0.90em;
+    }
+
+    #headerText {
+        padding-left: 10%;
+    }
+
+    #headerTitle>h1 {
+        font-size: 1em;
+    }
+
+    #mainContent>p {
+        font-size: 0.90em;
+    }
+
+
+    /* tillganglighet.html */
+    /* make list items take up more space on screen */
+    #accessibilityInfo>ul {
+        width: 60%;
+    }
+}
+
+
+
+
+@media screen and (max-width: 640px) {
+
+    /* index.html */
+    /* makes form inputs and text take up more space */
+    #contactForm>input {
+        width: 90%;
+    }
+
+    #contactForm>select {
+        width: 90%;
+    }
+
+    #contactForm>textarea {
+        width: 90%;
+    }
+
+    #mainContent>p {
+        width: 80%;
+    }
+
+
+    /* projects.html */
+    /* make project cards responsive and font-size smaller */
+    #projectCards>article {
+        height: auto;
+    }
+
+    #projectCards>article {
+        font-size: 0.75em;
+    }
+
+
+    /* tillganglighet.html */
+    /* text and list items take up more space */
+    #accessibilityInfo>p {
+        width: 80%;
+    }
+
+    #accessibilityInfo>ul {
+        width: 80%;
+    }
+
+
+    /* universal */
+    /* hide logo text */
+    #logo>h1 {
+        display: none;
+    }
+
+    /* nav links gets replaced with hamburger menu */
+    #navLinks {
+        display: none;
+        flex-direction: column;
+        background-color: #54755A;
+        position: absolute;
+        top: 6em;
+        right: 0;
+        width: 40%;
+    }
+
+    /* show hamburger menu icon */
+    #hamburgerMenu {
+        display: block;
+        color: white;
+        padding: 10px;
+    }
+
+    /* when checkbox is checked hamburger menu is displayed */
+    #toggleMenu:checked+label+#navLinks {
+        display: flex;
+    }
+
+}
